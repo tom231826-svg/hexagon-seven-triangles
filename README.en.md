@@ -8,9 +8,11 @@
 
 Six unit equilateral triangles fit together to cover a regular hexagon of side one. If seven could cover a larger hexagon, one triangle would have to cover the center and each of the other six a different vertex. Both proofs use these roles. The boundary and points below are studied after reduction to the unit hexagon.
 
-The difference is clearest **when the six outer triangles cover the entire boundary**. Baek and Kim use the positions where adjacent triangles hand off coverage along the boundary to locate **nine points that must all lie in the central triangle**. No unit equilateral triangle can contain all nine. This one argument covers the entire gap-free case.
+The difference is clearest **when the six outer triangles cover the entire boundary**. Baek and Kim use the positions where adjacent triangles hand off coverage along the boundary to locate **nine points that must all lie in the central triangle**. No open unit equilateral triangle can contain all nine. This one argument covers the entire gap-free case.
 
 In our proof, exactly one outer triangle would have reaches along its two adjacent edges that add up to more than one. We split the case by the longer of its two reaches. For large reaches, three geometric arguments use distances between boundary endpoints and interior points. For the smaller reaches that remain, **we fix a set of points for each of eleven intervals of reach values. Whenever several triangles could cover a point, we try each possible owner**. Exact arithmetic shows that every assignment leaves at least one triangle unable to contain all its points.
+
+![Left: Baek and Kim force nine points into the central triangle. Right: in one branch of our tree, two points a unit apart would force a side between them, leaving a required point on either side.](docs/proof-plate-en.png)
 
 **When the outer triangles leave a boundary gap**, Baek and Kim classify cases by which triangles cover the midpoints of the six segments from the center to the vertices. We classify nine patterns by which edges have a gap of positive length. Eight force two points more than one unit apart into the central triangle. When only edge $E_4$ has a gap, the contradiction depends on whether outer triangle $T_2$ contains a particular interior point. [Side-by-side comparison with links to both proofs](docs/proof-comparison.en.md)
 
