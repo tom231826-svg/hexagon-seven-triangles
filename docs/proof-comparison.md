@@ -36,6 +36,6 @@
 
 [선행팀의 유한점 제안](https://github.com/dylan0301/hexagon-cover-database/blob/26c0abe355394047b2da90be80d96ee3830e55fd/prompts/20260603prooftreeExample.txt#L54-L60) · [선행팀의 구간별 고정점 인증 방법](https://github.com/dylan0301/hexagon-cover-database/blob/47a136fcdb3b31d46d0bb1a54da81c2cf73b8222/proof/3XXX_CE0/31XX_Nplus1/310X_all_Vd0/3102X_fable5proof/ab-set/hole_set_noncover.md#L267-L288) · [우리의 열한 구간 정리](../lean/HexagonCover/NVerifiedBands.lean)
 
-구체적으로 $[0.81,0.83]$에서 고른 105점 중 39개는 담당 조각이 지정되고 66개는 어느 조각에나 맡길 수 있다. 원점에서 **$T_5$ 전체까지의 최단거리**가 $81\sqrt3/200$ 이상이면 모두 덮을 수 없다. 이 조건 하나를 지우면 동일한 105점과 담당을 만족하는 실제 일곱 조각이 있다. 이 유한점 진술에서는 구간 이름을 배치에 대한 별도 제약으로 붙이지 않는다. 이 사례의 차별점은 점을 썼다는 발상보다 **같은 입력에서 한 조각의 거리 조건이 가능 여부를 바꾼다는 양쪽 증거**에 있다. [105점 입력·배치·검산 자료](../finite/)
+구체적으로 $[0.81,0.83]$에서 고른 105점 중 39개는 담당 조각이 지정되고 66개는 어느 조각에나 맡길 수 있다. 원점에서 **$T_5$ 전체까지의 최단거리**가 $81\sqrt3/200$ 이상이면 모두 덮을 수 없다. 이 조건 하나를 지우면 동일한 105점과 담당을 만족하는 실제 일곱 조각이 있다. 이 유한점 진술에서는 구간 이름을 배치에 대한 별도 제약으로 붙이지 않는다. 이 사례의 차별점은 점을 썼다는 발상보다 **같은 입력에서 한 조각의 거리 조건이 가능 여부를 바꾼다는 양쪽 증거**에 있다. [105점 입력·배치·검산 자료](../finite/README.ko.md)
 
 2026년 11월 18일까지 검토한 선행 자료에서는 이 특정 거리 조건부 배제를 직접 유도하는 논증을 찾지 못했다. 9월 26일 혼합본이 인용한 105쪽 원고 P2와 2005년 제안 논문의 전문은 미확인이다. 따라서 이 유한점 명제의 세계 최초성은 미확정이다. [혼합본의 P2 서지, 16쪽](https://raw.githubusercontent.com/jcpaik/hexagon-cover-formalization/545a609e0225e664dc830310641f2ec0170ee181/hexagon_hybrid_proof.pdf#page=16) · [2005년 학술지 목차](https://geombina.uccs.edu/past-issues/volume-xv)

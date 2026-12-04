@@ -1,6 +1,6 @@
 # A clearance condition changes a 105-point covering problem
 
-[English overview](../README.en.md) · [한국어 개요](../README.md)
+[English overview](../README.en.md) · [이 문서의 한국어판](README.ko.md)
 
 Take the seven **closed** unit equilateral triangles $T_0,\ldots,T_5,C$ in the plane. Each may rotate and translate independently. Of the 105 distinct fixed points, 39 have prescribed triangles (three for each outer role, twenty-one for $C$). Each of the other 66 may belong to any of the seven. All coordinates and prescribed roles are in [points.json](data/points.json). A coordinate triple $[x,y,z]$ denotes $(x,y+z\sqrt3)$.
 
@@ -9,7 +9,13 @@ Take the seven **closed** unit equilateral triangles $T_0,\ldots,T_5,C$ in the p
 | Free position, subject to the three prescribed points | Yes. [Exact vertices](data/vertices.json) |
 | The same conditions, plus $\operatorname{dist}(0,T_5)\ge 81\sqrt3/200$ | No. [Ownership tree](data/tree.json) and [angle certificate](data/interval-402.json) |
 
-The distance is the infimum over the whole triangle, including its sides and interior. The label **0.81–0.83** identifies the original source of the point coordinates. Neither test imposes a further restriction on the triangles’ boundary reaches. The proposition concerns these 105 points in the unit hexagon. The two outcomes show that the specified distance condition cannot simply be dropped. They leave open the exact largest attainable clearance.
+The distance is the minimum over the whole closed triangle, including its sides and interior. The bound requires $T_5$ to avoid the open disk of radius $81\sqrt3/200$ centered at the origin. Tangency to the boundary circle is allowed.
+
+![A unit hexagon with T5 highlighted in teal and six other triangles outlined in gray. Squares mark the 39 prescribed points and circles mark the 66 free points. The circled point P lies inside T5 and the dashed clearance circle.](data/placement-en.png)
+
+In this placement, the nearest point of $T_5$ to the origin is $9\sqrt3/100\approx 0.1559$ units away. Only $T_5$ covers the marked point $P=(7/12,\sqrt3/12)$, point 134 in the data. Since $P$ lies strictly inside the disk of radius $81\sqrt3/200\approx 0.7015$, a cover satisfying the bound would need another triangle to cover $P$. The ownership tree rules out every assignment of the 66 free points, even when all seven triangles may move.
+
+The label **0.81–0.83** identifies the original source of the point coordinates. Neither test imposes a further restriction on the triangles’ boundary reaches. The proposition concerns these 105 points in the unit hexagon. The exact largest attainable clearance remains open.
 
 ## Reproduce
 
@@ -21,8 +27,6 @@ python3 -B finite/verify.py with-distance
 ```
 
 The first command checks all 21 squared side lengths, closed inclusion of the 39 prescribed points in their assigned triangles, coverage of all 66 free points, and the squared distance $243/10000$ for the displayed $T_5$. Each coordinate in the vertices file is a pair $[a,b]$ representing $a+b\sqrt3$.
-
-![Seven colored triangles covering 39 prescribed points (squares) and 66 free points (circles). The right panel shows the distance from the origin to T5 in this placement, about 0.1559, and the clearance bound, about 0.7015.](data/placement-en.png)
 
 The second command reads the original packet and tree, compares the prescribed roles and actual query coordinates with the published input, and verifies every reachable ownership branch. It visits 149 nodes and 468 distinct geometric contradictions. It checks that a leaf uses only prescribed points and points **already assigned to the same triangle on that path**. An actual simultaneous cover could follow the tree by choosing an owner at each queried point, even if multiple triangles cover it. Every such path ends in a checked contradiction.
 
